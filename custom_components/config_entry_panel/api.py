@@ -151,7 +151,7 @@ def _supports_options(entry) -> bool:
 
 def _serialize(hass: HomeAssistant, result: Any) -> dict[str, Any]:
     """The same JSON Home Assistant's own options flow API sends, so the frontend can render it alike."""
-    return FlowManagerIndexView(hass.config_entries.options)._prepare_result_json(result)  # noqa: SLF001
+    return FlowManagerIndexView(hass.config_entries.options)._prepare_result_json(result)  # private API, intentional
 
 
 # --- everybody -----------------------------------------------------------------------------------
